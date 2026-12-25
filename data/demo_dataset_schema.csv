@@ -1,0 +1,121 @@
+id,sender,subject,theme,classification,risk,received,domain,body
+1,sender1@cloud-docs.example,Verify your account now,General communication,Phishing,84,24 Dec 2026,cloud-docs.example,Fictional sample content for demonstration
+2,sender2@hr-careers.example,Updated employee policy,Document sharing,Phishing,78,24 Dec 2026,hr-careers.example,Fictional sample content for demonstration
+3,sender3@vendor-portal.example,Shared document awaiting review,HR / payroll,Legitimate,10,24 Dec 2026,vendor-portal.example,Fictional sample content for demonstration
+4,sender4@supplier-billing.example,New bank details for payment,Brand impersonation,Legitimate,35,24 Dec 2026,supplier-billing.example,Fictional sample content for demonstration
+5,sender5@account-verify.example,Mailbox storage warning,Credential theft,Suspicious,50,24 Dec 2026,account-verify.example,Fictional sample content for demonstration
+6,sender6@campus-notice.example,Monthly account statement,Payment fraud,Legitimate,13,24 Dec 2026,campus-notice.example,Fictional sample content for demonstration
+7,sender7@micros0ft-support.example,Payroll information update,General communication,Legitimate,6,24 Dec 2026,micros0ft-support.example,Fictional sample content for demonstration
+8,sender8@payroll-update.example,Unusual sign-in detected,Document sharing,Phishing,81,24 Dec 2026,payroll-update.example,Fictional sample content for demonstration
+9,sender9@trusted-service.example,Supplier remittance advice,HR / payroll,Phishing,76,24 Dec 2026,trusted-service.example,Fictional sample content for demonstration
+10,sender10@helpdesk-alert.example,Action required: password reset,Brand impersonation,Phishing,82,24 Dec 2026,helpdesk-alert.example,Fictional sample content for demonstration
+11,sender11@secure-login-check.example,Purchase order confirmation,Credential theft,Legitimate,17,24 Dec 2026,secure-login-check.example,Fictional sample content for demonstration
+12,sender12@acme-payments.example,Urgent invoice correction,Payment fraud,Legitimate,13,24 Dec 2026,acme-payments.example,Fictional sample content for demonstration
+13,sender13@cloud-docs.example,Verify your account now,General communication,Legitimate,28,24 Dec 2026,cloud-docs.example,Fictional sample content for demonstration
+14,sender14@hr-careers.example,Updated employee policy,Document sharing,Legitimate,18,24 Dec 2026,hr-careers.example,Fictional sample content for demonstration
+15,sender15@vendor-portal.example,Shared document awaiting review,HR / payroll,Suspicious,48,24 Dec 2026,vendor-portal.example,Fictional sample content for demonstration
+16,sender16@supplier-billing.example,New bank details for payment,Brand impersonation,Phishing,95,24 Dec 2026,supplier-billing.example,Fictional sample content for demonstration
+17,sender17@account-verify.example,Mailbox storage warning,Credential theft,Phishing,90,24 Dec 2026,account-verify.example,Fictional sample content for demonstration
+18,sender18@campus-notice.example,Monthly account statement,Payment fraud,Phishing,79,24 Dec 2026,campus-notice.example,Fictional sample content for demonstration
+19,sender19@micros0ft-support.example,Payroll information update,General communication,Legitimate,20,24 Dec 2026,micros0ft-support.example,Fictional sample content for demonstration
+20,sender20@payroll-update.example,Unusual sign-in detected,Document sharing,Suspicious,49,24 Dec 2026,payroll-update.example,Fictional sample content for demonstration
+21,sender21@trusted-service.example,Supplier remittance advice,HR / payroll,Legitimate,18,24 Dec 2026,trusted-service.example,Fictional sample content for demonstration
+22,sender22@helpdesk-alert.example,Action required: password reset,Brand impersonation,Legitimate,35,24 Dec 2026,helpdesk-alert.example,Fictional sample content for demonstration
+23,sender23@secure-login-check.example,Purchase order confirmation,Credential theft,Legitimate,6,24 Dec 2026,secure-login-check.example,Fictional sample content for demonstration
+24,sender24@acme-payments.example,Urgent invoice correction,Payment fraud,Phishing,84,24 Dec 2026,acme-payments.example,Fictional sample content for demonstration
+25,sender25@cloud-docs.example,Verify your account now,General communication,Phishing,82,24 Dec 2026,cloud-docs.example,Fictional sample content for demonstration
+26,sender26@hr-careers.example,Updated employee policy,Document sharing,Phishing,79,24 Dec 2026,hr-careers.example,Fictional sample content for demonstration
+27,sender27@vendor-portal.example,Shared document awaiting review,HR / payroll,Legitimate,5,24 Dec 2026,vendor-portal.example,Fictional sample content for demonstration
+28,sender28@supplier-billing.example,New bank details for payment,Brand impersonation,Legitimate,13,24 Dec 2026,supplier-billing.example,Fictional sample content for demonstration
+29,sender29@account-verify.example,Mailbox storage warning,Credential theft,Legitimate,15,24 Dec 2026,account-verify.example,Fictional sample content for demonstration
+30,sender30@campus-notice.example,Monthly account statement,Payment fraud,Suspicious,49,24 Dec 2026,campus-notice.example,Fictional sample content for demonstration
+31,sender31@micros0ft-support.example,Payroll information update,General communication,Legitimate,26,24 Dec 2026,micros0ft-support.example,Fictional sample content for demonstration
+32,sender32@payroll-update.example,Unusual sign-in detected,Document sharing,Phishing,82,24 Dec 2026,payroll-update.example,Fictional sample content for demonstration
+33,sender33@trusted-service.example,Supplier remittance advice,HR / payroll,Phishing,81,24 Dec 2026,trusted-service.example,Fictional sample content for demonstration
+34,sender34@helpdesk-alert.example,Action required: password reset,Brand impersonation,Phishing,91,24 Dec 2026,helpdesk-alert.example,Fictional sample content for demonstration
+35,sender35@secure-login-check.example,Purchase order confirmation,Credential theft,Suspicious,54,24 Dec 2026,secure-login-check.example,Fictional sample content for demonstration
+36,sender36@acme-payments.example,Urgent invoice correction,Payment fraud,Legitimate,27,24 Dec 2026,acme-payments.example,Fictional sample content for demonstration
+37,sender37@cloud-docs.example,Verify your account now,General communication,Legitimate,10,24 Dec 2026,cloud-docs.example,Fictional sample content for demonstration
+38,sender38@hr-careers.example,Updated employee policy,Document sharing,Legitimate,14,24 Dec 2026,hr-careers.example,Fictional sample content for demonstration
+39,sender39@vendor-portal.example,Shared document awaiting review,HR / payroll,Legitimate,22,24 Dec 2026,vendor-portal.example,Fictional sample content for demonstration
+40,sender40@supplier-billing.example,New bank details for payment,Brand impersonation,Phishing,78,24 Dec 2026,supplier-billing.example,Fictional sample content for demonstration
+41,sender41@account-verify.example,Mailbox storage warning,Credential theft,Phishing,88,24 Dec 2026,account-verify.example,Fictional sample content for demonstration
+42,sender42@campus-notice.example,Monthly account statement,Payment fraud,Phishing,96,24 Dec 2026,campus-notice.example,Fictional sample content for demonstration
+43,sender43@micros0ft-support.example,Payroll information update,General communication,Legitimate,25,24 Dec 2026,micros0ft-support.example,Fictional sample content for demonstration
+44,sender44@payroll-update.example,Unusual sign-in detected,Document sharing,Legitimate,9,24 Dec 2026,payroll-update.example,Fictional sample content for demonstration
+45,sender45@trusted-service.example,Supplier remittance advice,HR / payroll,Suspicious,58,24 Dec 2026,trusted-service.example,Fictional sample content for demonstration
+46,sender46@helpdesk-alert.example,Action required: password reset,Brand impersonation,Legitimate,28,24 Dec 2026,helpdesk-alert.example,Fictional sample content for demonstration
+47,sender47@secure-login-check.example,Purchase order confirmation,Credential theft,Legitimate,15,24 Dec 2026,secure-login-check.example,Fictional sample content for demonstration
+48,sender48@acme-payments.example,Urgent invoice correction,Payment fraud,Phishing,89,24 Dec 2026,acme-payments.example,Fictional sample content for demonstration
+49,sender49@cloud-docs.example,Verify your account now,General communication,Phishing,91,24 Dec 2026,cloud-docs.example,Fictional sample content for demonstration
+50,sender50@hr-careers.example,Updated employee policy,Document sharing,Phishing,82,24 Dec 2026,hr-careers.example,Fictional sample content for demonstration
+51,sender51@vendor-portal.example,Shared document awaiting review,HR / payroll,Legitimate,25,24 Dec 2026,vendor-portal.example,Fictional sample content for demonstration
+52,sender52@supplier-billing.example,New bank details for payment,Brand impersonation,Legitimate,32,24 Dec 2026,supplier-billing.example,Fictional sample content for demonstration
+53,sender53@account-verify.example,Mailbox storage warning,Credential theft,Legitimate,28,24 Dec 2026,account-verify.example,Fictional sample content for demonstration
+54,sender54@campus-notice.example,Monthly account statement,Payment fraud,Legitimate,20,24 Dec 2026,campus-notice.example,Fictional sample content for demonstration
+55,sender55@micros0ft-support.example,Payroll information update,General communication,Suspicious,59,24 Dec 2026,micros0ft-support.example,Fictional sample content for demonstration
+56,sender56@payroll-update.example,Unusual sign-in detected,Document sharing,Phishing,76,24 Dec 2026,payroll-update.example,Fictional sample content for demonstration
+57,sender57@trusted-service.example,Supplier remittance advice,HR / payroll,Phishing,84,24 Dec 2026,trusted-service.example,Fictional sample content for demonstration
+58,sender58@helpdesk-alert.example,Action required: password reset,Brand impersonation,Phishing,80,24 Dec 2026,helpdesk-alert.example,Fictional sample content for demonstration
+59,sender59@secure-login-check.example,Purchase order confirmation,Credential theft,Legitimate,27,24 Dec 2026,secure-login-check.example,Fictional sample content for demonstration
+60,sender60@acme-payments.example,Urgent invoice correction,Payment fraud,Suspicious,46,24 Dec 2026,acme-payments.example,Fictional sample content for demonstration
+61,sender61@cloud-docs.example,Verify your account now,General communication,Legitimate,10,24 Dec 2026,cloud-docs.example,Fictional sample content for demonstration
+62,sender62@hr-careers.example,Updated employee policy,Document sharing,Legitimate,30,24 Dec 2026,hr-careers.example,Fictional sample content for demonstration
+63,sender63@vendor-portal.example,Shared document awaiting review,HR / payroll,Legitimate,3,24 Dec 2026,vendor-portal.example,Fictional sample content for demonstration
+64,sender64@supplier-billing.example,New bank details for payment,Brand impersonation,Phishing,84,24 Dec 2026,supplier-billing.example,Fictional sample content for demonstration
+65,sender65@account-verify.example,Mailbox storage warning,Credential theft,Phishing,86,24 Dec 2026,account-verify.example,Fictional sample content for demonstration
+66,sender66@campus-notice.example,Monthly account statement,Payment fraud,Phishing,87,24 Dec 2026,campus-notice.example,Fictional sample content for demonstration
+67,sender67@micros0ft-support.example,Payroll information update,General communication,Legitimate,32,24 Dec 2026,micros0ft-support.example,Fictional sample content for demonstration
+68,sender68@payroll-update.example,Unusual sign-in detected,Document sharing,Legitimate,29,24 Dec 2026,payroll-update.example,Fictional sample content for demonstration
+69,sender69@trusted-service.example,Supplier remittance advice,HR / payroll,Legitimate,31,24 Dec 2026,trusted-service.example,Fictional sample content for demonstration
+70,sender70@helpdesk-alert.example,Action required: password reset,Brand impersonation,Suspicious,49,24 Dec 2026,helpdesk-alert.example,Fictional sample content for demonstration
+71,sender71@secure-login-check.example,Purchase order confirmation,Credential theft,Legitimate,20,24 Dec 2026,secure-login-check.example,Fictional sample content for demonstration
+72,sender72@acme-payments.example,Urgent invoice correction,Payment fraud,Phishing,77,24 Dec 2026,acme-payments.example,Fictional sample content for demonstration
+73,sender73@cloud-docs.example,Verify your account now,General communication,Phishing,79,24 Dec 2026,cloud-docs.example,Fictional sample content for demonstration
+74,sender74@hr-careers.example,Updated employee policy,Document sharing,Phishing,78,24 Dec 2026,hr-careers.example,Fictional sample content for demonstration
+75,sender75@vendor-portal.example,Shared document awaiting review,HR / payroll,Suspicious,52,24 Dec 2026,vendor-portal.example,Fictional sample content for demonstration
+76,sender76@supplier-billing.example,New bank details for payment,Brand impersonation,Legitimate,30,24 Dec 2026,supplier-billing.example,Fictional sample content for demonstration
+77,sender77@account-verify.example,Mailbox storage warning,Credential theft,Legitimate,5,24 Dec 2026,account-verify.example,Fictional sample content for demonstration
+78,sender78@campus-notice.example,Monthly account statement,Payment fraud,Legitimate,34,24 Dec 2026,campus-notice.example,Fictional sample content for demonstration
+79,sender79@micros0ft-support.example,Payroll information update,General communication,Legitimate,8,24 Dec 2026,micros0ft-support.example,Fictional sample content for demonstration
+80,sender80@payroll-update.example,Unusual sign-in detected,Document sharing,Phishing,79,24 Dec 2026,payroll-update.example,Fictional sample content for demonstration
+81,sender81@trusted-service.example,Supplier remittance advice,HR / payroll,Phishing,97,24 Dec 2026,trusted-service.example,Fictional sample content for demonstration
+82,sender82@helpdesk-alert.example,Action required: password reset,Brand impersonation,Phishing,90,24 Dec 2026,helpdesk-alert.example,Fictional sample content for demonstration
+83,sender83@secure-login-check.example,Purchase order confirmation,Credential theft,Legitimate,25,24 Dec 2026,secure-login-check.example,Fictional sample content for demonstration
+84,sender84@acme-payments.example,Urgent invoice correction,Payment fraud,Legitimate,30,24 Dec 2026,acme-payments.example,Fictional sample content for demonstration
+85,sender85@cloud-docs.example,Verify your account now,General communication,Suspicious,64,24 Dec 2026,cloud-docs.example,Fictional sample content for demonstration
+86,sender86@hr-careers.example,Updated employee policy,Document sharing,Legitimate,21,24 Dec 2026,hr-careers.example,Fictional sample content for demonstration
+87,sender87@vendor-portal.example,Shared document awaiting review,HR / payroll,Legitimate,35,24 Dec 2026,vendor-portal.example,Fictional sample content for demonstration
+88,sender88@supplier-billing.example,New bank details for payment,Brand impersonation,Phishing,95,24 Dec 2026,supplier-billing.example,Fictional sample content for demonstration
+89,sender89@account-verify.example,Mailbox storage warning,Credential theft,Phishing,91,24 Dec 2026,account-verify.example,Fictional sample content for demonstration
+90,sender90@campus-notice.example,Monthly account statement,Payment fraud,Phishing,90,24 Dec 2026,campus-notice.example,Fictional sample content for demonstration
+91,sender91@micros0ft-support.example,Payroll information update,General communication,Legitimate,5,24 Dec 2026,micros0ft-support.example,Fictional sample content for demonstration
+92,sender92@payroll-update.example,Unusual sign-in detected,Document sharing,Legitimate,33,24 Dec 2026,payroll-update.example,Fictional sample content for demonstration
+93,sender93@trusted-service.example,Supplier remittance advice,HR / payroll,Legitimate,6,24 Dec 2026,trusted-service.example,Fictional sample content for demonstration
+94,sender94@helpdesk-alert.example,Action required: password reset,Brand impersonation,Legitimate,34,24 Dec 2026,helpdesk-alert.example,Fictional sample content for demonstration
+95,sender95@secure-login-check.example,Purchase order confirmation,Credential theft,Suspicious,66,24 Dec 2026,secure-login-check.example,Fictional sample content for demonstration
+96,sender96@acme-payments.example,Urgent invoice correction,Payment fraud,Phishing,91,24 Dec 2026,acme-payments.example,Fictional sample content for demonstration
+97,sender97@cloud-docs.example,Verify your account now,General communication,Phishing,88,24 Dec 2026,cloud-docs.example,Fictional sample content for demonstration
+98,sender98@hr-careers.example,Updated employee policy,Document sharing,Phishing,83,24 Dec 2026,hr-careers.example,Fictional sample content for demonstration
+99,sender99@vendor-portal.example,Shared document awaiting review,HR / payroll,Legitimate,35,24 Dec 2026,vendor-portal.example,Fictional sample content for demonstration
+100,sender100@supplier-billing.example,New bank details for payment,Brand impersonation,Suspicious,42,24 Dec 2026,supplier-billing.example,Fictional sample content for demonstration
+101,sender101@account-verify.example,Mailbox storage warning,Credential theft,Legitimate,19,24 Dec 2026,account-verify.example,Fictional sample content for demonstration
+102,sender102@campus-notice.example,Monthly account statement,Payment fraud,Legitimate,12,24 Dec 2026,campus-notice.example,Fictional sample content for demonstration
+103,sender103@micros0ft-support.example,Payroll information update,General communication,Legitimate,26,24 Dec 2026,micros0ft-support.example,Fictional sample content for demonstration
+104,sender104@payroll-update.example,Unusual sign-in detected,Document sharing,Phishing,96,24 Dec 2026,payroll-update.example,Fictional sample content for demonstration
+105,sender105@trusted-service.example,Supplier remittance advice,HR / payroll,Phishing,92,24 Dec 2026,trusted-service.example,Fictional sample content for demonstration
+106,sender106@helpdesk-alert.example,Action required: password reset,Brand impersonation,Phishing,92,24 Dec 2026,helpdesk-alert.example,Fictional sample content for demonstration
+107,sender107@secure-login-check.example,Purchase order confirmation,Credential theft,Legitimate,29,24 Dec 2026,secure-login-check.example,Fictional sample content for demonstration
+108,sender108@acme-payments.example,Urgent invoice correction,Payment fraud,Legitimate,21,24 Dec 2026,acme-payments.example,Fictional sample content for demonstration
+109,sender109@cloud-docs.example,Verify your account now,General communication,Legitimate,27,24 Dec 2026,cloud-docs.example,Fictional sample content for demonstration
+110,sender110@hr-careers.example,Updated employee policy,Document sharing,Suspicious,66,24 Dec 2026,hr-careers.example,Fictional sample content for demonstration
+111,sender111@vendor-portal.example,Shared document awaiting review,HR / payroll,Legitimate,33,24 Dec 2026,vendor-portal.example,Fictional sample content for demonstration
+112,sender112@supplier-billing.example,New bank details for payment,Brand impersonation,Phishing,90,24 Dec 2026,supplier-billing.example,Fictional sample content for demonstration
+113,sender113@account-verify.example,Mailbox storage warning,Credential theft,Phishing,89,24 Dec 2026,account-verify.example,Fictional sample content for demonstration
+114,sender114@campus-notice.example,Monthly account statement,Payment fraud,Phishing,98,24 Dec 2026,campus-notice.example,Fictional sample content for demonstration
+115,sender115@micros0ft-support.example,Payroll information update,General communication,Suspicious,71,24 Dec 2026,micros0ft-support.example,Fictional sample content for demonstration
+116,sender116@payroll-update.example,Unusual sign-in detected,Document sharing,Legitimate,20,24 Dec 2026,payroll-update.example,Fictional sample content for demonstration
+117,sender117@trusted-service.example,Supplier remittance advice,HR / payroll,Legitimate,30,24 Dec 2026,trusted-service.example,Fictional sample content for demonstration
+118,sender118@helpdesk-alert.example,Action required: password reset,Brand impersonation,Legitimate,11,24 Dec 2026,helpdesk-alert.example,Fictional sample content for demonstration
+119,sender119@secure-login-check.example,Purchase order confirmation,Credential theft,Legitimate,13,24 Dec 2026,secure-login-check.example,Fictional sample content for demonstration
+120,sender120@acme-payments.example,Urgent invoice correction,Payment fraud,Phishing,96,24 Dec 2026,acme-payments.example,Fictional sample content for demonstration
